@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+uploads/*.pdf
+generated_ppts/*.pptx
+.streamlit/secrets.toml
+*.egg-info/
+dist/
+build/
